@@ -2,4 +2,6 @@ This is the official documentation for maintaining and updating the R-Ladies Chi
   
 Our website currently uses blogdown and the academic theme. Thank you to Alison Presmanes Hill's [awesome tutorial](https://github.com/apreshill/blogdown-workshop) for helping us start this website.   
   
+Official documentation for the academic theme can be found [here](https://sourcethemes.com/academic/docs/).  
+  
 The current maintainer of the website is [Katherine Simeon](https://github.com/katherinesimeon).  
