@@ -7,9 +7,9 @@ See R-Ladies Global's social media guidelines [here](https://github.com/rladies/
   
 The [R-Ladies Chicago Twitter Handle](https://twitter.com/RLadiesChicago) allows us to post relevant news for our local members and interact with other chapters around the world. Any time we post on Twitter, this tweet automatically gets posted to the main channel of the local Slack. Therefore, while Twitter should be an active channel of communication, it should also be used efficiently and succinctly (we don't want to clog up the Slack channel!)  
   
-## Great reasons to Tweet:  
+## Great reasons to Tweet  
   
-Good reasons to tweet include (but are not limited to):  
+Great reasons to tweet include (but are not limited to):  
    
 * To announce a Meetup or other open R-Ladies Chicago event.  
 * To live tweet at a local R-Ladies Chicago Chapter event.   
