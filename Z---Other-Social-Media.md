@@ -25,3 +25,20 @@ While potential resources (i.e., link to a blogpost, retweeting Hadley Wickham, 
 Any board member is welcome to tweet from the account! In fact, it is better to have all hands on deck in order to post things to social media in a timely manner. This is particularly important for when we live-tweet events.  
   
     
+  
+# Slack  
+  
+R-Ladies Chicago members can join our slack [here](https://rladiesinvite.herokuapp.com/). This platform is a space for chapter members to interact in-between in-person/synchronous meetups. This also is the primary mode of communication for the R-Ladies Chicago Board.  
+  
+## Channels  
+  
+There are multiple channels for members to chat on, such as:  
+  
+#r-hacks  
+#r-help  
+#jobs  
+#sg - study groups  
+#career_brunch_learn  
+#blogs  
+   
+Board members can make new channels based on interests of members.  
