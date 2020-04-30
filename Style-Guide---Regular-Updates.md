@@ -67,4 +67,7 @@ Upon receiving a blog submission:
 * Add any tags that might be useful in the header under `tags: [""]`  
 * Format date as YYYY-MM-DDTT  
   
-This file should be saved in the `development` branch in **content** >> **post**.  
+This file should be saved in the `development` branch in **content** >> **post**.    
+   
+   
+   
