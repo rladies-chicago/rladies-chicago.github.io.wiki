@@ -41,4 +41,9 @@ There are multiple channels for members to chat on, such as:
 #career_brunch_learn  
 #blogs  
    
-Board members can make new channels based on interests of members.  
+Board members can make new channels based on interests of members.    
+  
+# Photos  
+  
+We want to have a variety of photos from our events! Photos can be found on the R-Ladies Chicago **Google Drive** under the **Photos** folder. Each sub-folder in photos corresponds to a specific event and is labelled with the date and a key event words (e.g. **YYYY-MM-DD EVENT NAME**). You are free to use these photos for the R-Ladies Chicago website, Twitter, and other social media.    
+  
