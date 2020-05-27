@@ -4,4 +4,4 @@ Our website currently uses blogdown and the academic theme. Thank you to Alison 
   
 Official documentation for the academic theme can be found [here](https://sourcethemes.com/academic/docs/).  
   
-The current maintainer of the website is [Katherine Simeon](https://github.com/katherinesimeon).  
+The current maintainer of the website is [Abby Smith](https://github.com/abbylsmith).  
